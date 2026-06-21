@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "BizFlow Access",
+    "slug": "bizflow-access",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo-base.png",
+    "splash": {
+      "image": "./assets/logo-base.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF7ED"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.bizflow.access"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/logo-base.png"
+    },
+    "sdkVersion": "54.0.0"
+  }
+}
